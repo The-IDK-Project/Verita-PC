@@ -1,0 +1,16 @@
+/* Dark Theme */
+QMainWindow {
+    background-color: #36393f;
+}
+
+QListView {
+    background-color: #2f3136;
+    color: #dcddde;
+    border: none;
+}
+
+QTextEdit {
+    background-color: #36393f;
+    color: #dcddde;
+    border: 1px solid #40444b;
+}
